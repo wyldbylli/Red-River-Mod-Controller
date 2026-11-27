@@ -36,10 +36,6 @@ Use **Save profile** to name the current selection. **Load profile** brings thos
 
 Click a mod’s **name** to open its settings panel. Use **Find setting** to narrow the list, and click **Save settings** with the game closed. When it edits an existing file, the controller keeps the previous copy as a `.manager.bak` file.
 
-Supported editors include **Advanced Radar, BodyPanel, IRRLooted?, IRR Body Locator, IRR Stance HUD, RaidSkills, Safehouse Overhaul, and Unsafe Safes**. Available options depend on the installed mod version.
-
-**IRR Raid AI Config** is adjusted live during a raid. Enable it in the controller, then use **Ctrl+Shift+G** in-game to open the AI panel.
-
 The controller refreshes after you install, remove, or change a mod outside the app. **Reload** refreshes immediately. Download and install new mod versions separately.
 
 ## Launch through Steam
